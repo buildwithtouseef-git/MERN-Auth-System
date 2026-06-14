@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui;
+}
+
+body {
+  background: #0b1220;
+}
+
+/* CENTER PAGE */
+.auth-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.auth-card {
+  width: 420px;
+  background: #111827;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+.subtext {
+  text-align: center;
+  color: #9ca3af;
+  margin-bottom: 20px;
+}
+
+/* FORM */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background: #0f172a;
+  color: white;
+}
+
+input:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+/* BUTTON */
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #6366f1, #06b6d4);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.02);
+}
+
+button:disabled {
+  opacity: 0.6;
+}
+
+/* ERROR SUCCESS */
+.error {
+  background: #ef4444;
+  padding: 10px;
+  border-radius: 8px;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.success {
+  background: #10b981;
+  padding: 10px;
+  border-radius: 8px;
+  color: white;
+  margin-bottom: 10px;
+}
+
+/* LOGIN LINK */
+.bottom-text {
+  text-align: center;
+  margin-top: 15px;
+  color: #9ca3af;
+}
+
+.bottom-text a {
+  color: #6366f1;
+  text-decoration: none;
+}
+
+.bottom-text a:hover {
+  text-decoration: underline;
+}
+
+.field-error {
+  color: #ff4d4f;
+  font-size: 14px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
